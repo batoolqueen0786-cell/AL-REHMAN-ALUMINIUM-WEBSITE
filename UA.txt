@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AL RHMAN ALUMINUM & INTERIOR WORKS</title>
+<style>
+/* GENERAL RESET */
+*{margin:0; padding:0; box-sizing:border-box;}
+body, html{font-family: Arial, Helvetica, sans-serif; scroll-behavior: smooth;}
+a{text-decoration:none;}
+img{max-width:100%; border-radius:8px;}
+
+/* HEADER */
+header{
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+position:sticky;
+top:0;
+z-index:999;
+}
+header h1{font-size:22px;}
+nav a{color:white; margin:0 15px; font-size:16px;}
+nav a:hover{color:#00c3ff;}
+
+/* HERO SECTION */
+.hero{
+background:url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover no-repeat;
+height:450px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+position:relative;
+}
+.hero h2{
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+font-size:40px;
+}
+.hero .hero-btn{
+background:#00c3ff;
+color:white;
+padding:12px 25px;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+.hero .hero-btn:hover{background:#008c9e;}
+
+/* SECTIONS */
+section{padding:50px 20px; text-align:center;}
+h2{margin-bottom:40px; color:#111;}
+
+/* SERVICES & GALLERY GRID */
+.service-grid, .gallery-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px;}
+.service, .gallery-item{background:white; padding:20px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s;}
+.service:hover, .gallery-item:hover{transform:scale(1.05);}
+.service h3{margin:15px 0; color:#111;}
+
+/* ABOUT & CONTACT */
+.about p, .contact p{margin:15px 0; color:#333;}
+.contact{background:#222; color:white;}
+.contact .btn-whatsapp{background:#25D366; color:white; padding:12px 25px; border-radius:8px; font-weight:bold; display:inline-block; margin-top:15px; transition:0.3s;}
+.contact .btn-whatsapp:hover{background:#128C7E;}
+.map{margin-top:20px; width:100%; height:300px; border-radius:10px; overflow:hidden;}
+
+/* FOOTER */
+footer{background:#111; color:white; text-align:center; padding:20px;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+header{flex-direction:column;text-align:center;}
+nav{margin-top:10px;}
+.hero h2{font-size:28px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>AL RHMAN ALUMINUM & INTERIOR WORKS</h1>
+<nav>
+<a href="#hero">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+<h2>Professional Aluminum & Interior Solutions</h2>
+<a href="https://wa.me/03136730027" target="_blank" class="hero-btn">Contact on WhatsApp</a>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+<h2>Our Services</h2>
+<div class="service-grid">
+<div class="service">
+<h3>Aluminum Repairing</h3>
+<p>Professional repairing of aluminum doors, windows, and frames.</p>
+</div>
+<div class="service">
+<h3>Sliding Windows</h3>
+<p>Modern sliding aluminum windows for homes & offices.</p>
+</div>
+<div class="service">
+<h3>Blinds Services</h3>
+<p>High-quality installation and maintenance of window blinds.</p>
+</div>
+<div class="service">
+<h3>Cladding Sheets</h3>
+<p>Durable aluminum cladding sheets for buildings and shops.</p>
+</div>
+</div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery" id="gallery">
+<h2>Our Work Gallery</h2>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1599200539100-83f41d07cd69" alt="Aluminum Work">
+<img src="https://images.unsplash.com/photo-1581092580492-39c25c5df36b" alt="Sliding Windows">
+<img src="https://images.unsplash.com/photo-1597370708553-9e091dc5d963" alt="Interior Work">
+<img src="https://images.unsplash.com/photo-1581579184308-3948312a9a1e" alt="Blinds Installation">
+<img src="https://images.unsplash.com/photo-1597616248495-d4aa2466b213" alt="Cladding Sheet">
+<img src="https://images.unsplash.com/photo-1601385583634-0f799e9126e2" alt="Aluminum Door">
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+<h2>About Our Work</h2>
+<p>AL RHMAN ALUMINUM & INTERIOR WORKS provides professional aluminum fabrication and interior solutions.
+We specialize in aluminum repairing, sliding windows, blinds services, and cladding sheets.
+Our goal is to deliver reliable and modern aluminum solutions for homes, offices, and shops.</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p><strong>Phone:</strong> 03136730027</p>
+<p><strong>Address:</strong> Near Aziz Hotel, Railway Road, Multan, Pakistan</p>
+<a href="https://wa.me/03136730027" target="_blank" class="btn-whatsapp">Contact on WhatsApp</a>
+<div class="map">
+<iframe src="https://www.google.com/maps?q=Near+Aziz+Hotel+Railway+Road+Multan&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 AL RHMAN ALUMINUM & INTERIOR WORKS | All Rights Reserved</p>
+</footer>
+
+<script>
+// Optional WhatsApp click alert
+document.querySelectorAll('.btn-whatsapp').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+        console.log('WhatsApp contact clicked!');
+    });
+});
+</script>
+
+</body>
+</html>
